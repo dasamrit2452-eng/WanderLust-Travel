@@ -1,0 +1,29 @@
+WANDERLUST — TESTING GUIDE
+==========================
+
+1. HOME + NAVIGATION
+- Test Home, Destinations, About, Contact and Plan a trip from desktop and mobile.
+- Test hero links, destination image cards, footer links and Back to top.
+
+2. DESTINATIONS
+- Search Bali, France or a category.
+- Test every category and both price sort orders.
+- Open every Discover more link and check the destination details.
+
+3. FORMS
+- Submit empty forms and confirm browser validation blocks them.
+- Submit valid booking and contact forms.
+- Static mode: check browser localStorage keys wanderlustBookings and wanderlustMessages.
+- API mode: run node server.js and check data/bookings.json and data/messages.json.
+
+4. RESPONSIVE
+- Test 375px, 390px, 430px, tablet and desktop widths.
+- Confirm the mobile menu opens and links navigate.
+- Confirm there is no horizontal overflow.
+
+5. ACCESSIBILITY + PERFORMANCE
+- Keyboard-test links, inputs and buttons.
+- Run Lighthouse in Chrome for each main page. Record actual results; do not estimate scores.
+
+LIMITATION
+The optional API is a local enquiry receiver. It is not production-hardened and does not provide live booking inventory, payment processing, transactional email, authentication or admin access.
